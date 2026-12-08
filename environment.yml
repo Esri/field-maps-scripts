@@ -4,7 +4,7 @@ channels:
   - conda-forge
 dependencies:
   - arcgis=2.4.*
-  - arcgis-mapping=2.4.*
+  - arcgis-mapping=5.1.*
   - cairo>=1.16.0
   - jinja2>=2.11.2
   - pango>=1.42.4
@@ -17,3 +17,4 @@ dependencies:
   - pip:
       - pyproj==3.7.0
       - cartopy>=0.18.0
+      - appnope; sys_platform == 'darwin'

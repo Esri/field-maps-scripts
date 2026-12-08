@@ -36,7 +36,7 @@ A set of Python scripts and notebooks to help configure maps and manage data for
 
 ### Instructions
 
-This repository recommends the ArcGIS API for Python version 2.4.2. We recommend setting up your
+This repository recommends the ArcGIS API for Python version 2.4.x. We recommend setting up your
 local environment via Anaconda.
 
 1. [Install Anaconda](https://developers.arcgis.com/python/guide/install-and-set-up/)

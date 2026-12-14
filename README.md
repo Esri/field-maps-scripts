@@ -13,7 +13,7 @@ A set of Python scripts and notebooks to help configure maps and manage data for
 
 ### Notebooks
 
-- [Bulk Update Maps for Use in Collector or Field Maps](notebooks/Bulk%20Update%20Maps%20for%20Use%20in%20Collector%20or%20Field%20Maps.ipynb)
+- [Bulk Update Maps for Use in Field Maps](notebooks/Bulk%20Update%20Maps%20for%20Use%20in%20Field%20Maps.ipynb)
 - [Field Apps Deployment Using Python](notebooks/Field%20Apps%20Deployment%20Using%20Python.ipynb)
 - [Generate PDF Report](notebooks/Generate%20PDF%20Report/Generate%20PDF%20Report.ipynb)
 - [Add GPS Metadata Fields (Pro)](notebooks/Add%20GPS%20Metadata%20Fields.ipynb)

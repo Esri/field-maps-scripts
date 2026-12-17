@@ -27,6 +27,7 @@ import logging
 import logging.handlers
 import traceback
 import sys
+import os
 from arcgis.gis import GIS
 from arcgis.features import FeatureLayer
 
@@ -90,7 +91,10 @@ def main(arguments):
             found_attach = layer.attachments.search(args.where)
             for attach in found_attach:
                 try:
-                    layer.attachments.download(attachment_id=attach['ID'], oid=attach['PARENTOBJECTID'], save_path=args.out_folder)
+                    layer.attachments.download(attachment_id=attach['ID'], oid=attach['PARENTOBJECTID'], 
+                                               save_path=os.path.join(args.out_folder, 
+                                                                      str(attach['PARENTOBJECTID']),
+                                                                      str(attach['ID'])))
                 except Exception:
                     try:
                         print(f"Failed to download attachment {attach['NAME']} from object id {attach['PARENTOBJECTID']}'")

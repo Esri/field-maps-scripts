@@ -91,8 +91,9 @@ def main(arguments):
             found_attach = layer.attachments.search(args.where)
             for attach in found_attach:
                 try:
-                    layer.attachments.download(attachment_id=attach['ID'], oid=attach['PARENTOBJECTID'], 
-                                               save_path=os.path.join(args.out_folder, 
+                    layer.attachments.download(attachment_id=attach['ID'],
+                                               oid=attach['PARENTOBJECTID'],
+                                               save_path=os.path.join(args.out_folder,
                                                                       str(attach['PARENTOBJECTID']),
                                                                       str(attach['ID'])))
                 except Exception:

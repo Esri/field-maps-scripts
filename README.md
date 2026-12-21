@@ -13,12 +13,10 @@ A set of Python scripts and notebooks to help configure maps and manage data for
 
 ### Notebooks
 
-- [Add Field Maps App ID to ArcGIS Enterprise](notebooks/Add%20Field%20Maps%20App%20ID%20to%20ArcGIS%20Enterprise.ipynb)
 - [Bulk Update Maps for Use in Collector or Field Maps](notebooks/Bulk%20Update%20Maps%20for%20Use%20in%20Collector%20or%20Field%20Maps.ipynb)
 - [Field Apps Deployment Using Python](notebooks/Field%20Apps%20Deployment%20Using%20Python.ipynb)
 - [Generate PDF Report](notebooks/Generate%20PDF%20Report/Generate%20PDF%20Report.ipynb)
 - [Add GPS Metadata Fields (Pro)](notebooks/Add%20GPS%20Metadata%20Fields.ipynb)
-- [Add Offset Metadata Fields (Pro)](notebooks/Add%20Offset%20Metadata%20Fields.ipynb)
 - [Add GPS Metadata Fields](notebooks/Add%20GPS%20Metadata%20Fields_FS.ipynb)
 - [Configure Search](notebooks/Configure%20Search.ipynb)
 - [Location Sharing Status](notebooks/Location%20Sharing%20Status.ipynb)
@@ -32,14 +30,14 @@ A set of Python scripts and notebooks to help configure maps and manage data for
 
 ### Requirements
 
-- ArcGIS API for Python 2.3.1
-- Python 3.9.x to 3.11.x is required to use the ArcGIS API for Python 2.3.1.
+- ArcGIS API for Python 2.4.x
+- Python 3.10.x to 3.13.x is required to use the ArcGIS API for Python 2.4.x
 - ArcGIS Field Maps (web and mobile applications)
 - ArcGIS Pro 2.9+ (Add `GPS Metadata Fields (Pro)` and `Add Offset Metadata Fields (Pro)` only)
 
 ### Instructions
 
-This repository recommends the ArcGIS API for Python version 2.3.1. We recommend setting up your
+This repository recommends the ArcGIS API for Python version 2.4.x. We recommend setting up your
 local environment via Anaconda.
 
 1. [Install Anaconda](https://developers.arcgis.com/python/guide/install-and-set-up/)
@@ -66,7 +64,7 @@ Please see our [guidelines for contributing](https://github.com/esri/contributin
 
 ## Licensing
 
-Copyright 2022 Esri
+Copyright 2026 Esri
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
